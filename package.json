@@ -1,0 +1,29 @@
+{
+  "name": "telegram-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@vercel/speed-insights": "^1.2.0",
+    "axios": "^1.12.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "html-to-text": "^9.0.5",
+    "marked": "^15.0.12",
+    "moment": "^2.30.1",
+    "mysql2": "^3.15.2",
+    "node-geocoder": "^4.4.1",
+    "react-markdown": "^10.1.0",
+    "serverless-http": "^4.0.0",
+    "string-similarity": "^4.0.4"
+  }
+}
